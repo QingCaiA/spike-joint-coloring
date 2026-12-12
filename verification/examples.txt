@@ -1,0 +1,9 @@
+(6, 139)  period 146, 17 colors, checked every edge residue
+(6, 154)  period 309, 17 colors, checked every edge residue
+(6, 154)  532 points mod 8504, independent and linked both ways
+  block length for joint obstruction = 6880224
+(7, 209)  782 points mod 14044, independent and linked both ways
+  block length for joint obstruction = 17304532
+(10, 422)  1820 points mod 43528, independent and linked both ways
+  block length for joint obstruction = 144292288
+Illustrations only. See verification/statements.txt for theorems.

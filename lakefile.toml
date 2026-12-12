@@ -1,0 +1,15 @@
+name = "spike-joint-coloring"
+version = "1.0.0"
+defaultTargets = ["Joint"]
+
+[[lean_lib]]
+name = "Spike"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Joint"
+
+[[lean_lib]]
+name = "Last"

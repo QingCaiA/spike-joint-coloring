@@ -1,0 +1,3 @@
+$ lake env leanchecker --fresh --verbose Joint
+replaying Joint with --fresh
+exit 0

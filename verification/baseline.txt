@@ -1,0 +1,27 @@
+QingCaiA/spike-last-residue e0b28186f69776b5c22899ec90dd93407912b87f (LF)
+53cbf4df2245e318aacbde51d1c32be64f4de66c  Last/Stagger.lean
+e34d5bd32af286579e71e51728edc0ab79676225  Solution/Body.lean
+ad520a48ca91c8c764da6f6cc78e337082e0c18b  Solution/Border.lean
+4d43bbad2547807210e2b47906ff874ad5ad3f60  Solution/Comparison.lean
+a25454745fb412eaa428ff738bf1eb8399d6cf8c  Solution/Cover.lean
+e567323463193e964414dd933f4e8d44e62443a4  Solution/Density.lean
+20b6daede08920e0adaef4382d6d71c45505bcf6  Solution/Edge.lean
+e2a3ef7a0f9722d27cd16c8e63ceabe7b402efa8  Solution/Exceptional.lean
+d170e19620da1d67c0f7d2b9242ded2416b41ae6  Solution/Formula.lean
+6383e3b27577c19a75550f38e43c78f6ec7ebd01  Solution/General.lean
+a8b63010f259ff50d7e2ae6b557a83d45c6b55bf  Solution/Obstruction.lean
+37a55896028fb108a602a1458f365bd1f7c0a432  Solution/Packing.lean
+ab921ca7143113d0c3323e9c32fe983540d749be  Solution/Rectangle.lean
+1708f7cf47162f81f06aacaa093f120cb0257f88  Solution/Sums.lean
+fcbde9ab23c3d81e0b76eff5219039ac3f922fce  Solution/Upper.lean
+acdd9e2af8c5b93e1b56f2ad634974e4697b0432  Spike/Arc.lean
+f93cbcbd138f9681eb603b5d6236f7cec75911ad  Spike/Basic.lean
+863f144e0af1bb2d13af884452d539a81e38b9c8  Spike/Count.lean
+eb003cda790f0d6752dc62e7253ca5791abfb17f  Spike/Cycle.lean
+d8801bff3c68d6e92869b4eaa076199b27c0cc82  Spike/Double.lean
+150ed7fec8b39a9198f1a227ed4b586b7e801d73  Spike/Fold.lean
+f08c63a00caef9ddeda82e6638ef779f7a52c392  Spike/Graph.lean
+eea5009ae0154f71da031b027d08e30ff5ba48e3  Spike/Rigid.lean
+44be9685beb7c8db34da9b6b2e6d8ffc487f1d6d  Spike/Scale.lean
+be7757e4578bc738a8d79cbc1b3aea98cc25ff11  Spike/SquareFold.lean
+bab9a035e167dbe388756df6c21a929c53e5d39d  Spike/Windows.lean
